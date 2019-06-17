@@ -13,4 +13,4 @@ Baza je kreirana migracijom iz projekta:
 * dok su u projektu **ProdajaSladoleda.Domain** kreirane odgovarajuce klase za entitete i relacije.
 
 **Dijagram baze:**
-https://user-images.githubusercontent.com/51711988/59629352-eb1e2080-9142-11e9-99f8-521f2f7f1686.jpg
+![ProdajaSladoledaERModel](https://user-images.githubusercontent.com/51711988/59629352-eb1e2080-9142-11e9-99f8-521f2f7f1686.jpg)
