@@ -5,7 +5,7 @@ Ceo projekat se sastoji od vise podprojekata (slojeva). To su:
 -	**ProdajaSladoleda.EFCommands**, klasna biblioteka za implementaciju definisane poslovne politike kroz Microsoft-ov EntityFrameworkCore.
 
 Zatim slede projekti koji su u dodiru sa korisnicima aplikacije. To su
-**API** i **WEB** koji se nalaze u folderu **Applications**u rutu glavnog projekta.
+**API** i **WEB** koji se nalaze u folderu **Applications** u rutu glavnog projekta.
 
 U **API** projektu su kontroleri za sve entitete, sa opisom akcija koje rade, u okviru **summary**-a, a u **WEB**-u su samo dva ključna: **products** i **categories**. Za **API** je instaliran i Swagger.
 
