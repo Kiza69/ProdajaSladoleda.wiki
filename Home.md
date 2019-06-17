@@ -1,1 +1,11 @@
-Welcome to the ProdajaSladoleda wiki!
+Dokumentacija projekta
+
+
+
+# ProdajaSladoleda
+
+Projekat za predmet ASP
+
+
+Zoran Ljepoja 43/15
+Visoka ICT škola
