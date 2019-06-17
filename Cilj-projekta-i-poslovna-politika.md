@@ -8,7 +8,7 @@ kupac (_**customer**_), zaposleni (_**employee**_) i admin.
 * Neregistrovani korisnik vidi aktivne proizvode, bez mogućnosti da ih poruči.
 * Registrovani korisnik vidi aktivne proizvode, i može da ih poruči.
 Kreira porudžbinu (_**order**_), sa njenim stavkama (_**orderdetail**_). Nakon kreiranja biva obavešten emailom da je porudžbina uspešno kreirana(samo u **API**-ju).
-* Zaposleni i administrator imaju mogućnost **CRUD **operacija nad entitetima, npr. zaposleni doda novi proizvod u bazu, o čemu administrator biva odmah obavešten emailom(samo u **WEB**-u).
+* Zaposleni i administrator imaju mogućnost **CRUD** operacija nad entitetima, npr. zaposleni doda novi proizvod u bazu, o čemu administrator biva odmah obavešten emailom(samo u **WEB**-u).
 
 **Postoji nekoliko pravila vezano za entitete.**
 
