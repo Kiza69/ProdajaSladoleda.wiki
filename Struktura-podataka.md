@@ -1,4 +1,4 @@
-Termini u zagradama su uzeti za entitete za bazu podataka **ProdajaSladoleda**.
+Termini u zagradama (sa prethodne strane) su uzeti za entitete za bazu podataka **ProdajaSladoleda**.
 
 Na osnovu ER modela kreirana je istoimena baza podataka sa tabelama za odgovarajuće entitete i relacijama izmedju njih.
 
