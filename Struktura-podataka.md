@@ -1,0 +1,17 @@
+Termini u zagradama su uzeti za entitete za bazu podataka **ProdajaSladoleda**.
+
+Na osnovu ER modela kreirana je istoimena baza podataka sa tabelama za odgovarajuće entitete i relacijama izmedju njih.
+
+Baza je kreirana migracijom iz projekta:
+
+* **ProdajaSladoleda.DataAccess** metodom „code first“ iz Microsoft-ovog **EntityFrameworkCore**-a 
+
+* sa konfiguracijama datim u folderu **ProdajaSladoleda.DataAccess/Cofigurations**,
+
+* DbContext-om (folder **ProdajaSladoleda.DataAccess/EFDataAcces**), 
+
+* dok su u projektu **ProdajaSladoleda.Domain** kreirane odgovarajuce klase za entitete i relacije.
+
+**Dijagram baze:**
+
+
