@@ -14,6 +14,8 @@ Zatim slede slojevi koji su u dodiru sa korisnicima aplikacije. To su
 
 U **API** projektu su kontroleri za sve entitete, sa opisom akcija koje rade, u okviru **summary**-a, a u **WEB**-u su samo dva ključna: **products** i **categories**. Za **API** je instaliran i Swagger.
 
+![](https://user-images.githubusercontent.com/51711988/59632872-8c10d980-914b-11e9-9653-f354220ee07f.jpg)
+
 Odnosi između slojeva su sledeći:
 
 -	**API** i **WEB** se referenciraju na **ProdajaSladoleda.Application**, **ProdajaSladoleda.DataAccess** i **ProdajaSladoleda.EFCommands**;
