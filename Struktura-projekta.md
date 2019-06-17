@@ -1,8 +1,13 @@
 Ceo projekat se sastoji od vise podprojekata (slojeva). To su:
+
+![](https://user-images.githubusercontent.com/51711988/59631682-b319dc00-9148-11e9-9eb4-2d832267fdeb.jpg)
+
 -	**ProdajaSladoleda.DataAccess**, klasna biblioteka za pristup i konfigurisanje podataka;
 -	**ProdajaSladoleda.Domain**, klasna biblioteka za definisanje tabela i relacija između njih;
 -	**ProdajaSladoleda.Application**, klasna biblioteka u kojoj se definišu potrebe poslovne politike, interfejsi za komande(**Commands**), klase za prenos podataka(**DataTransfer**), klase za filtraciju podataka(**Searches**) i klase za izuzetke (**Exceptions**);
 -	**ProdajaSladoleda.EFCommands**, klasna biblioteka za implementaciju definisane poslovne politike kroz Microsoft-ov EntityFrameworkCore.
+
+
 
 Zatim slede projekti koji su u dodiru sa korisnicima aplikacije. To su
 **API** i **WEB** koji se nalaze u folderu **Applications** u rutu glavnog projekta.
